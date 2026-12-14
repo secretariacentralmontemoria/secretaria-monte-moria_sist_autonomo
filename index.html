@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Secretaria do Centro Monte Moriá: cartão de membro, presenças, actas e cartas de recomendação.">
+  <meta name="theme-color" content="#12213a">
+  <!-- Política de segurança: só ficheiros do próprio site; sem scripts nem estilos em linha. HTTPS opcional para o gateway de mensagens. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob: mediastream:; connect-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+  <title>Secretaria — Centro Monte Moriá</title>
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/secretaria-extra.css">
+</head>
+<body>
+  <a class="skip" href="#v20-sec">Saltar para o conteúdo</a>
+  <header class="app-head">
+    <div class="brand">
+      <img id="brand-logo" alt="Logótipo da igreja" width="42" height="42">
+      <div><h1>Secretaria</h1><p>Assembleia de Deus Pentecostal · Centro Monte Moriá</p></div>
+    </div>
+    <div class="head-actions">
+      <span id="role-status" class="badge" role="status"></span>
+      <button type="button" id="btn-lock" class="btn sm" hidden>Entrar com PIN</button>
+      <button type="button" id="btn-theme" class="btn sm" aria-label="Alternar tema (automático, claro, escuro)">Tema</button>
+    </div>
+  </header>
+  <main id="v20-sec" class="app-main" tabindex="-1" aria-live="polite"></main>
+  <footer class="app-foot"><span id="save-status">Dados guardados neste navegador</span> · armazenamento: <span id="engine">—</span></footer>
+  <div id="toasts" aria-live="polite"></div>
+
+  <noscript><p class="empty">Este sistema precisa de JavaScript activo.</p></noscript>
+  <script src="js/logo.js" defer></script>
+  <script src="js/host.js" defer></script>
+  <script src="js/sec-core.js" defer></script>
+  <script src="js/membros.js" defer></script>
+  <script src="js/sec-cartao.js" defer></script>
+  <script src="js/sec-presencas.js" defer></script>
+  <script src="js/sec-mensagens.js" defer></script>
+  <script src="js/sec-acta.js" defer></script>
+  <script src="js/sec-carta.js" defer></script>
+  <script src="js/definicoes.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
